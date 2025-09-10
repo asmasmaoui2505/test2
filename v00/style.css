@@ -1,0 +1,151 @@
+/* ---------------- Body & Global Styles ---------------- */
+* {
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, sans-serif;
+
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* ---------------- Page Title ---------------- */
+#title {
+  font-size: 36px;
+  text-align: center;
+  color: #57423f;
+  font-family: "Lucida Handwriting", cursive;
+  margin-bottom: 40px;
+  background-color: transparent;
+}
+
+/* ---------------- Input & Buttons Container ---------------- */
+#entree {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 50%;
+  background-color: #e7dcd2;
+  border: 2px solid #a7655f;
+  border-radius: 10px;
+  padding: 30px 20px;
+}
+
+/* Question text */
+#question {
+  width: 100%;
+  text-align: left;
+  font-family: "Lucida Handwriting", cursive;
+  font-size: 16px;
+  background-color: transparent;
+  color: #57423f;
+}
+
+/* Input field */
+#todo {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  cursor: text;
+}
+
+/* Buttons */
+#adding,
+#deleting {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #f18d85;
+  color: #57423f;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #ee7f77;
+}
+
+/* ---------------- Todo List Container ---------------- */
+#sortie {
+  width: 50%;
+  max-width: 100%;
+  margin-top: 20px;
+  background-color:#e7dcd2;
+  border: 2px solid #a7655f;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+}
+
+/* ---------------- Individual Todo Items ---------------- */
+.todo-item {
+  display: flex;
+  align-items: center; /* vertically align checkbox and text */
+  gap: 10px; /* space between checkbox and text */
+  padding: 10px 15px;
+  border-radius: 5px;
+  background-color: #edeae9;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Ensure checkbox aligns perfectly with text */
+.todo-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0; /* remove default margin that misaligns */
+  vertical-align: middle;
+  cursor: pointer;
+  background-color: #d32f2f;
+}
+
+/* Todo text */
+.todo-item span {
+  flex-grow: 1;
+  font-size: 16px;
+  line-height: 1.2; /* ensures vertical centering */
+  display: inline-block; /* fix alignment issues with flex */
+
+}
+
+/* Completed tasks */
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: #aaa;
+
+}
+
+/* Optional delete button aligned right */
+.todo-item button {
+  background-color: #f44336;
+  padding: 5px 10px;
+  font-size: 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.todo-item button:hover {
+  background-color: #d32f2f;
+}
